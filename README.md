@@ -11,7 +11,6 @@ Ler quadrinhos, acompanhar anime e mangá e sincronizar tudo entre seus aparelho
 
 [![Site](https://img.shields.io/badge/site-acerola.app-ff3366?style=for-the-badge&labelColor=11111a)](https://acerola.app)
 [![Brand](https://img.shields.io/badge/brand-brand.acerola.app-7c3aed?style=for-the-badge&labelColor=11111a)](https://brand.acerola.app)
-[![Docs](https://img.shields.io/badge/docs-docs.acerola.app-ea76cb?style=for-the-badge&labelColor=11111a)](https://docs.acerola.app/)
 
 <br/>
 
