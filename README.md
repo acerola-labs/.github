@@ -57,32 +57,6 @@ Ler quadrinhos, acompanhar anime e mangá e sincronizar tudo entre seus aparelho
   </tr>
 </table>
 
-### 🧩 Outros Projetos & Experimentos
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/acerola-labs/acerola-auth">acerola-auth</a></h4>
-      <p>Servidor de autenticação com Spring Boot e painel admin em React.</p>
-      <img src="https://skillicons.dev/icons?i=java,spring,react,ts" alt="Java, Spring, React, TypeScript" />
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/acerola-labs/acerola-rag">acerola-rag</a></h4>
-      <p>Chat com RAG usando LlamaIndex, Qdrant e observabilidade com Langfuse.</p>
-      <img src="https://skillicons.dev/icons?i=python,svelte" alt="Python, Svelte" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/acerola-labs/acerola-mangadex">acerola-mangadex</a></h4>
-      <p>CLI em Rust para download direto de capítulos e mangás do MangaDex.</p>
-      <img src="https://skillicons.dev/icons?i=rust" alt="Rust" />
-    </td>
-    <td width="50%" valign="top">
-    </td>
-  </tr>
-</table>
-
 ### 📦 Repositórios Arquivados
 
 <details>
