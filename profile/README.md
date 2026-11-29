@@ -16,7 +16,7 @@ Ler quadrinhos, acompanhar anime e mangá e sincronizar tudo entre seus aparelho
 <br/>
 
 ### 🛠️ Stack do Ecossistema
-<img src="https://skillicons.dev/icons?i=rust,tauri,kotlin,svelte,ts,tailwind,postgres,docker,linux,git,github&perline=11" alt="Tecnologias Acerola Labs" />
+<img src="https://skillicons.dev/icons?i=rust,tauri,kotlin,androidstudio,svelte,ts,tailwind,postgres,docker,linux,git,github&perline=12" alt="Tecnologias Acerola Labs" />
 
 </div>
 
@@ -35,7 +35,7 @@ Ler quadrinhos, acompanhar anime e mangá e sincronizar tudo entre seus aparelho
     <td width="50%" valign="top">
       <h4><a href="https://github.com/acerola-labs/acerola-reader">acerola-reader</a></h4>
       <p>Leitor de quadrinhos e mangás para desktop e Android com sincronização P2P.</p>
-      <img src="https://skillicons.dev/icons?i=rust,tauri,kotlin" alt="Rust, Tauri, Kotlin" /><br/><br/>
+      <img src="https://skillicons.dev/icons?i=rust,tauri,kotlin,androidstudio" alt="Rust, Tauri, Kotlin, Android" /><br/><br/>
       <a href="https://docs.reader.acerola.app"><img src="https://img.shields.io/badge/docs-reader.acerola.app-7c3aed?style=flat-square" alt="Docs" /></a>
       <a href="https://github.com/acerola-labs/acerola-reader/releases"><img src="https://img.shields.io/badge/releases-download-ea76cb?style=flat-square" alt="Releases" /></a>
     </td>
