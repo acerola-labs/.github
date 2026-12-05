@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.acerola.app/brand/banners/github-2560x1280.png" alt="Acerola Labs" width="100%">
+  <img src="https://cdn.acerola.app/banners/acerola/github/2560x1280.png" alt="Acerola Labs" width="100%">
 </p>
 
 <div align="center">
@@ -95,7 +95,7 @@ Ler quadrinhos, acompanhar anime e mangá e sincronizar tudo entre seus aparelho
 
 <div align="center">
 
-<img src="https://cdn.acerola.app/brand/icons/mascot/web/icon-512.png" width="56" alt="Mascote da Acerola" />
+<img src="https://cdn.acerola.app/icons/mascot/default/web/icon-512.png" width="56" alt="Mascote da Acerola" />
 
 <sub>Feito no Brasil · código aberto · identidade visual em <a href="https://brand.acerola.app">brand.acerola.app</a></sub>
 
