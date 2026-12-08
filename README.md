@@ -9,8 +9,8 @@
 **Sistemas integrados para consumo de mídia e conteúdo self-hosted.**<br/>
 Ler quadrinhos, acompanhar anime e mangá e sincronizar tudo entre seus aparelhos.
 
-[![Site](https://img.shields.io/badge/site-acerola.app-ff3366?style=for-the-badge&labelColor=11111a)](https://acerola.app)
-[![Brand](https://img.shields.io/badge/brand-brand.acerola.app-7c3aed?style=for-the-badge&labelColor=11111a)](https://brand.acerola.app)
+[![Site](https://raw.githubusercontent.com/acerola-labs/.github/main/profile/assets/badges/site.svg)](https://acerola.app)
+[![Brand](https://raw.githubusercontent.com/acerola-labs/.github/main/profile/assets/badges/brand.svg)](https://brand.acerola.app)
 
 <br/>
 
@@ -29,14 +29,14 @@ Ler quadrinhos, acompanhar anime e mangá e sincronizar tudo entre seus aparelho
       <h4><a href="https://github.com/acerola-labs/acerola">acerola</a></h4>
       <p>O hub e portal da família de apps self-host (reader, sync, brand) — acerola.app.</p>
       <img src="https://skillicons.dev/icons?i=svelte,ts,tailwind" alt="Svelte, TypeScript, Tailwind" /><br/><br/>
-      <a href="https://acerola.app"><img src="https://img.shields.io/badge/site-acerola.app-ff3366?style=flat-square" alt="Site" /></a>
+      <a href="https://acerola.app"><img src="https://raw.githubusercontent.com/acerola-labs/.github/main/profile/assets/badges/site-small.svg" alt="Site" /></a>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/acerola-labs/acerola-reader">acerola-reader</a></h4>
       <p>Leitor de quadrinhos e mangás para desktop e Android com sincronização P2P.</p>
       <img src="https://skillicons.dev/icons?i=rust,tauri,kotlin,androidstudio" alt="Rust, Tauri, Kotlin, Android" /><br/><br/>
-      <a href="https://docs.reader.acerola.app"><img src="https://img.shields.io/badge/docs-reader.acerola.app-7c3aed?style=flat-square" alt="Docs" /></a>
-      <a href="https://github.com/acerola-labs/acerola-reader/releases"><img src="https://img.shields.io/badge/releases-download-ea76cb?style=flat-square" alt="Releases" /></a>
+      <a href="https://docs.reader.acerola.app"><img src="https://raw.githubusercontent.com/acerola-labs/.github/main/profile/assets/badges/docs-reader.svg" alt="Docs" /></a>
+      <a href="https://github.com/acerola-labs/acerola-reader/releases"><img src="https://raw.githubusercontent.com/acerola-labs/.github/main/profile/assets/badges/releases.svg" alt="Releases" /></a>
     </td>
   </tr>
   <tr>
@@ -44,14 +44,14 @@ Ler quadrinhos, acompanhar anime e mangá e sincronizar tudo entre seus aparelho
       <h4><a href="https://github.com/acerola-labs/acerola-sync">acerola-sync</a></h4>
       <p>Extensão de navegador e servidor Rust com sincronização automática para o AniList.</p>
       <img src="https://skillicons.dev/icons?i=svelte,ts,rust,postgres" alt="Svelte, TypeScript, Rust, Postgres" /><br/><br/>
-      <a href="https://github.com/acerola-labs/acerola-sync/releases"><img src="https://img.shields.io/badge/releases-download-ea76cb?style=flat-square" alt="Releases" /></a>
+      <a href="https://github.com/acerola-labs/acerola-sync/releases"><img src="https://raw.githubusercontent.com/acerola-labs/.github/main/profile/assets/badges/releases.svg" alt="Releases" /></a>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/acerola-labs/acerola-brand">acerola-brand</a></h4>
       <p>Design system e padrão de todos os apps: tokens, fontes, ícones, mascote e kit de projeto.</p>
       <img src="https://skillicons.dev/icons?i=svelte,ts,tailwind" alt="Svelte, TypeScript, Tailwind" /><br/><br/>
-      <a href="https://brand.acerola.app"><img src="https://img.shields.io/badge/brand%20book-brand.acerola.app-7c3aed?style=flat-square" alt="Brand Book" /></a>
-      <a href="https://cdn.acerola.app"><img src="https://img.shields.io/badge/cdn-cdn.acerola.app-ff3366?style=flat-square" alt="CDN" /></a>
+      <a href="https://brand.acerola.app"><img src="https://raw.githubusercontent.com/acerola-labs/.github/main/profile/assets/badges/brand-book.svg" alt="Brand Book" /></a>
+      <a href="https://cdn.acerola.app"><img src="https://raw.githubusercontent.com/acerola-labs/.github/main/profile/assets/badges/cdn.svg" alt="CDN" /></a>
     </td>
   </tr>
 </table>
